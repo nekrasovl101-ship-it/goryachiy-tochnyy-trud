@@ -1,0 +1,8 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.printWidth": 110,
+  "prettier.singleQuote": true,
+  "files.exclude": { "node_modules": true },
+  "search.exclude": { "index.html": true }
+}
