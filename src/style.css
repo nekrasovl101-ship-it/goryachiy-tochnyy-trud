@@ -1096,13 +1096,3 @@ button:disabled {
     top: 150px;
   }
 }
-
-#lock { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; background: #160904f2; backdrop-filter: blur(8px); transition: opacity .45s; }
-#lock[hidden] { display: none; }
-#lock.off { opacity: 0; pointer-events: none; }
-#lock .box { width: min(440px, 88vw); background: var(--cof); border: 3px solid var(--ink); border-radius: 18px; padding: 26px 24px 18px; text-align: center; box-shadow: 0 20px 60px #000a; }
-#lock h2 { margin: 0 0 10px; font: 26px Russo, sans-serif; color: var(--gold); }
-#lock p { margin: 0 0 18px; font: 500 16px/1.4 Rub, sans-serif; color: var(--cream); }
-#lock input { width: 100%; box-sizing: border-box; font: 22px Russo, sans-serif; text-align: center; letter-spacing: 2px; padding: 12px; border-radius: 12px; border: 3px solid var(--ink); background: var(--cream); color: var(--ink); margin-bottom: 12px; text-transform: uppercase; }
-#lock button { width: 100%; }
-#lock .err { color: #ff8a73; min-height: 22px; margin: 10px 0 0; }
