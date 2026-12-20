@@ -1,4 +1,5 @@
 // Точка входа: загрузка, управление, камера, главный цикл и картинка.
+import { lock } from './lock.js';
 import * as THREE from 'three';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
@@ -1508,6 +1509,7 @@ class App {
     } else r.render(this.scene, this.cam);
   }
 }
+lock();
 const app = new App();
 window.gtt = app;
 app.load().catch((e) => {
